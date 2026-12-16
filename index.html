@@ -1108,45 +1108,112 @@
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="bg-white py-20 md:py-28 scroll-padding">
-      <div class="max-w-7xl mx-auto px-4 md:px-10">
-        <div class="grid md:grid-cols-2 gap-16 items-center">
-          <div>
-            <span class="section-badge">About</span>
-            <h2 class="text-3xl md:text-4xl font-extrabold text-[#0f172a] mt-4 leading-tight">Where precision <br />meets <span class="text-[#1e3a8a]">patient comfort</span></h2>
-            <p class="text-slate-500 mt-5 leading-relaxed text-base">
-              Court Street Dental was founded with a clear mission: to bring world-class 
-              dental care to Wexford. Our clinic is equipped with cutting-edge technology, 
-              strict sterilization protocols, and a team of specialists who treat every 
-              patient with empathy and precision.
-            </p>
-            <div class="grid grid-cols-2 gap-4 mt-8">
-              <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 hover:border-[#1e3a8a]/20 transition-all hover:shadow-md">
-                <span class="font-extrabold text-[#1e3a8a] text-2xl block">100%</span>
-                <span class="text-slate-500 text-sm font-medium">Sterilization guarantee</span>
-              </div>
-              <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 hover:border-[#1e3a8a]/20 transition-all hover:shadow-md">
-                <span class="font-extrabold text-[#1e3a8a] text-2xl block">15+</span>
-                <span class="text-slate-500 text-sm font-medium">Years combined expertise</span>
-              </div>
-              <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 hover:border-[#1e3a8a]/20 transition-all hover:shadow-md">
-                <span class="font-extrabold text-[#1e3a8a] text-2xl block">Digital</span>
-                <span class="text-slate-500 text-sm font-medium">Radiography &amp; 3D imaging</span>
-              </div>
-              <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 hover:border-[#1e3a8a]/20 transition-all hover:shadow-md">
-                <span class="font-extrabold text-[#1e3a8a] text-2xl block">Eco</span>
-                <span class="text-slate-500 text-sm font-medium">Sustainable practice</span>
-              </div>
-            </div>
+  <section id="about" class="bg-white py-20 md:py-28 scroll-padding">
+  <div class="max-w-7xl mx-auto px-4 md:px-10">
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+      <div>
+        <span class="section-badge">About</span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-[#0f172a] mt-4 leading-tight">
+          Caring for smiles <br />in Enniscorthy <span class="text-[#1e3a8a]">since 2003</span>
+        </h2>
+
+        <!-- Short intro (always visible) -->
+        <p class="text-slate-500 mt-5 leading-relaxed text-base">
+          Established in 2003, Court Street Dental Centre has been providing quality
+          dental care to the people of Enniscorthy and the surrounding areas for over
+          two decades. Conveniently located in the heart of Enniscorthy town, we pride
+          ourselves on offering a friendly, welcoming and professional environment
+          where patients of all ages can feel comfortable and confident in their
+          dental care.
+        </p>
+
+        <!-- Expandable full text -->
+        <div id="about-more" class="hidden">
+          <p class="text-slate-500 mt-4 leading-relaxed text-base">
+            Our experienced dentists, Dr Roland Woods, who joined the practice in 2004,
+            and Dr Frank Rowe, who joined in 2005, are committed to providing
+            comprehensive dental care for the whole family. Whether you are attending
+            for a routine check-up, preventative treatment or more advanced dental
+            procedures, our aim is always to deliver excellent care tailored to your
+            individual needs.
+          </p>
+          <p class="text-slate-500 mt-4 leading-relaxed text-base">
+            We offer a wide range of treatments, including general and family dentistry,
+            with the added benefit of an onsite dental hygienist to help you maintain a
+            healthy smile. Dr Woods also provides dental implant and orthodontic
+            treatments, while Dr Rowe offers cosmetic treatments, including anti-wrinkle
+            injections and Invisalign, helping patients achieve the smile and confidence
+            they desire.
+          </p>
+          <p class="text-slate-500 mt-4 leading-relaxed text-base">
+            We believe in continually investing in our practice to ensure our patients
+            benefit from modern techniques and technology. Our recent installation of
+            state-of-the-art OPG and CBCT imaging equipment allows us to provide enhanced
+            diagnostic imaging and treatment planning, reflecting our ongoing commitment
+            to improving the care and services we offer.
+          </p>
+          <p class="text-slate-500 mt-4 leading-relaxed text-base">
+            At Court Street Dental Centre, we understand that visiting the dentist can be
+            daunting for some people. We are particularly proud of our reputation for
+            caring for nervous and anxious patients, taking the time to listen, reassure
+            and ensure every patient feels relaxed, respected and at ease. We believe that
+            a positive dental experience begins with trust and a gentle, understanding
+            approach.
+          </p>
+          <p class="text-slate-500 mt-4 leading-relaxed text-base">
+            We are also proud to have cared for both Medical Card and private patients
+            throughout the years, and remain committed to making quality dental care
+            accessible to our local community.
+          </p>
+          <p class="text-slate-500 mt-4 leading-relaxed text-base">
+            Your smile is our priority. Whether you are a long-standing patient or
+            considering joining our practice for the first time, you can expect a warm
+            welcome at Court Street Dental Centre. We look forward to caring for you and
+            your family's smiles for many years to come.
+          </p>
+        </div>
+
+        <!-- Read More / Read Less button -->
+        <button id="about-toggle" type="button"
+          class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#1e3a8a] hover:text-[#0f172a] transition-colors"
+          aria-expanded="false" aria-controls="about-more">
+          <span id="about-toggle-label">Read More</span>
+          <svg id="about-toggle-icon" class="w-4 h-4 transition-transform duration-300" fill="none"
+               stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+
+        <!-- Stats (dynamic years since 2003) -->
+        <div class="grid grid-cols-2 gap-4 mt-8">
+          <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 hover:border-[#1e3a8a]/20 transition-all hover:shadow-md">
+            <span class="font-extrabold text-[#1e3a8a] text-2xl block" id="years-since-2003">20+</span>
+            <span class="text-slate-500 text-sm font-medium">Years caring for Enniscorthy</span>
           </div>
-          <div class="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200/60 aspect-[4/3] bg-[#f1f5f9]">
-            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80" alt="Court Street Dental modern clinic interior" class="w-full h-full object-cover" loading="lazy" />
-            <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/5 to-transparent"></div>
+          <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 hover:border-[#1e3a8a]/20 transition-all hover:shadow-md">
+            <span class="font-extrabold text-[#1e3a8a] text-2xl block">2</span>
+            <span class="text-slate-500 text-sm font-medium">Experienced dentists</span>
+          </div>
+          <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 hover:border-[#1e3a8a]/20 transition-all hover:shadow-md">
+            <span class="font-extrabold text-[#1e3a8a] text-2xl block">OPG &amp; CBCT</span>
+            <span class="text-slate-500 text-sm font-medium">State-of-the-art imaging</span>
+          </div>
+          <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 hover:border-[#1e3a8a]/20 transition-all hover:shadow-md">
+            <span class="font-extrabold text-[#1e3a8a] text-2xl block">All ages</span>
+            <span class="text-slate-500 text-sm font-medium">Family &amp; anxious-patient care</span>
           </div>
         </div>
       </div>
-    </section>
+
+      <div class="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200/60 aspect-[4/3] bg-[#f1f5f9]">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80"
+             alt="Court Street Dental Centre clinic interior in Enniscorthy"
+             class="w-full h-full object-cover" loading="lazy" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/5 to-transparent"></div>
+      </div>
+    </div>
+  </div>
+</section>
 
     <!-- ==================== TREATMENTS + PRICELIST ==================== -->
     <section id="treatments" class="py-20 md:py-28 bg-[#f8fafc] scroll-padding">
@@ -2055,5 +2122,32 @@
       });
     })();
   </script>
+<script>
+  // Dynamic years since 2003
+  (function () {
+    const startYear = 2003;
+    const currentYear = new Date().getFullYear();
+    const years = currentYear - startYear;
+    const el = document.getElementById('years-since-2003');
+    if (el) el.textContent = years + '+';
+  })();
+
+  // Read More / Read Less toggle
+  (function () {
+    const btn = document.getElementById('about-toggle');
+    const more = document.getElementById('about-more');
+    const label = document.getElementById('about-toggle-label');
+    const icon = document.getElementById('about-toggle-icon');
+    if (!btn || !more) return;
+
+    btn.addEventListener('click', function () {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      more.classList.toggle('hidden', expanded);
+      label.textContent = expanded ? 'Read More' : 'Read Less';
+      icon.classList.toggle('rotate-180', !expanded);
+    });
+  })();
+</script>
 </body>
 </html>
